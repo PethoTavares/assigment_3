@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+</head>
+<body>
+    <h1>Math Operations Results</h1>
+    <ul>
+        {% for step, value in steps.items %}
+            <li>{{ step }} = {{ value }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">Try Again</a>
+</body>
+</html>

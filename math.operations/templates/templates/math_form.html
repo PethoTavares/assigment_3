@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Math Operations</title>
+</head>
+<body>
+    <h1>Enter values for X, Y, Z</h1>
+    <form method="post">
+        {% csrf_token %}
+        <label>X: <input type="number" name="x" required></label><br>
+        <label>Y: <input type="number" name="y" required></label><br>
+        <label>Z: <input type="number" name="z" required></label><br>
+        <button type="submit">Calculate</button>
+    </form>
+</body>
+</html>
